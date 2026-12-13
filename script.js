@@ -476,15 +476,15 @@ const projectData = {
     year: '2026',
     category: 'Full Stack POS & Enterprise Systems',
     image: 'assets/project-smart-billing.jpg',
-    desc: 'High-performance Point of Sale (POS), Indian GST Billing, and Inventory Management platform engineered with React.js, Tailwind CSS, Spring Boot 3, and MySQL. Features high-speed barcode scanning, automated CGST/SGST/IGST tax splits, dual-format thermal slip & A4 GST tax invoices, customer credit ledger (Khata book), and financial analytics.',
+    desc: 'High-performance Point of Sale (POS), Indian GST Billing, and 15-module Inventory & Accounting platform engineered with React.js, Tailwind CSS, Spring Boot 3, and MySQL. Features bilingual English/Hindi support, responsive mobile POS tabs, sub-100ms barcode scanning, automated CGST/SGST/IGST tax splits, dual thermal/A4 invoices, WhatsApp Khata reminders, and P&L analytics.',
     highlights: [
-      'Engineered high-speed POS billing interface with instant barcode scanner (F2) and SKU auto-completion.',
-      'Automated Indian GST computation engine supporting 0%, 5%, 12%, 18%, and 28% tax slabs with HSN/SAC code tracking.',
-      'Dual-format invoice generation supporting 80mm thermal retail roll slips and official A4 GST tax invoices with 1-click print.',
-      'Real-time customer credit ledger (Khata Book) managing dues, payment settlements, and customer profiles.',
-      'Spring Boot 3 REST backend with JPA data layer, MySQL 8.0 ACID compliance, and low-stock reorder alerts.'
+      'Engineered 15-module retail suite including POS Billing, Stock Purchases, Wholesale Dispatch, Quotations, P&L Statement, and Cash Register Z-Report.',
+      'Full Bilingual (English & हिंदी) interface with responsive mobile Catalog/Cart tab switcher, collapsible sidebar drawer, and 3-dots quick navigation.',
+      'Automated Indian GST computation engine supporting 0%, 5%, 12%, 18%, and 28% tax slabs with HSN/SAC code tracking and GSTR-1 exports.',
+      'Dual-format invoice generation supporting 80mm thermal retail roll slips and official A4 GST tax invoices with dynamic UPI QR payments.',
+      'Real-time customer credit ledger (Khata Book) with 1-click WhatsApp payment reminders, due settlements, and Spring Boot 3 + MySQL ACID backend.'
     ],
-    tech: ['React.js', 'Spring Boot 3', 'Java 17', 'MySQL', 'Tailwind CSS', 'REST APIs', 'Indian GST'],
+    tech: ['React.js', 'Spring Boot 3', 'Java 17', 'MySQL', 'Tailwind CSS', 'PWA', 'Indian GST'],
     github: 'https://github.com/abhishektripathi9/Smart-Billing-Inventory-Management-System',
     liveDemo: './smart-billing/index.html'
   },
